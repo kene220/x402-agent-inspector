@@ -1,0 +1,22 @@
+name = "x402-agent-inspector"
+main = "src/index.ts"
+compatibility_date = "2026-04-01"
+
+[vars]
+PUBLIC_URL = "https://x402-agent-inspector.xtladf8.workers.dev"
+
+[[services]]
+binding = "SVC_EASTASIA"
+service = "x402-eastasia-pulse"
+
+[[services]]
+binding = "SVC_DEVSCOUT"
+service = "x402-devscout-intel"
+
+[[services]]
+binding = "SVC_MACROFIN"
+service = "x402-macrofin-intel"
+
+[[services]]
+binding = "SVC_GEOLOGISTICS"
+service = "x402-geologistics-intel"
